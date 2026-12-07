@@ -3,7 +3,7 @@ upstream:
   type: "standalone"
   repo: https://github.com/openhwgroup/cve2
   branch: main
-  commit: d7f21568028a1114be663599bd42145dccf28928
+  commit: 48e6c278868278fe24e8f7d7bfd7a1dff4d10e8e
 import:
   rtl:
     - path: "rtl"
